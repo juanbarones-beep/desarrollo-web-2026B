@@ -296,6 +296,7 @@ input[type="submit"]:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 15px rgba(200, 16, 46, .3);
 }
+<<<<<<< HEAD
 
 /* Alertas y mensajes de sesión */
 .aviso-error {
@@ -314,3 +315,5 @@ input[type="submit"]:hover {
     margin-bottom: 0;
     font-size: 0.95rem;
 }
+=======
+>>>>>>> 845414b2f1fb68f177b4ed922ae31edc2b9f7b9a
