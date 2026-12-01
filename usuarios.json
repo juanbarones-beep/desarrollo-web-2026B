@@ -1,0 +1,14 @@
+[
+    {
+        "usuario": "admin",
+        "nombre": "Marta Ortiz",
+        "rol": "administrador",
+        "clave": "$2y$10$huzI.a2b9Mzj3UMz62w4W.Qw0nTLA.mEl0Xpy.QCrpPd1DoKgkcSO"
+    },
+    {
+        "usuario": "asesor",
+        "nombre": "Julián Medina",
+        "rol": "asesor_mercantil",
+        "clave": "$2y$10$m8Hv1QWA0MqhmOxXuI8Z3uA2fykBIyzHdI5kzxBU1DmM50UhA.YWe"
+    }
+]
