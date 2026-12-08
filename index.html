@@ -24,12 +24,10 @@
             <li><a href="index.html">Inicio</a></li>
             <li><a href="#servicios">Servicios</a></li>
             <li><a href="#estadisticas">Estadísticas</a></li>
+            <li><a href="comercios.php">Directorio (BD)</a></li>
             <li><a href="empresas.html">Empresas</a></li>
             <li><a href="contacto.html">Contacto</a></li>
-<<<<<<< HEAD
             <li><a href="login.php">Acceso</a></li>
-=======
->>>>>>> 845414b2f1fb68f177b4ed922ae31edc2b9f7b9a
         </ul>
     </nav>
 
@@ -47,7 +45,7 @@
 
             <video controls poster="1.png" width="500">
                 <source src="12.mp4" type="video/mp4">
-                <track src="subtitulos.vtt" kind="captions" srclang="es" label="Español">       
+                <track src="subtitulos.vtt" kind="captions" srclang="es" label="Español">
             </video>
 
             <p>
@@ -103,7 +101,7 @@
 
             <article>
                 <h3>Distribución y Cantidad de Comercios por Municipio</h3>
-                <table border="1">
+                <table>
                     <caption>Censo y Registro Mercantil Registrado en Casanare</caption>
                     <thead>
                         <tr>
@@ -157,7 +155,7 @@
             <aside>
                 <h3>Calculadora Interactiva de Proyección de Ingresos</h3>
                 <p>Seleccione el sector de su empresa y el número de comercios para estimar el ingreso promedio esperado:</p>
-                
+
                 <div class="form-group">
                     <label for="sectorEmpresa">Sector Empresarial:</label>
                     <select id="sectorEmpresa">
@@ -173,8 +171,8 @@
                 </div>
 
                 <button type="button" id="btnCalcularProyeccion">Calcular Proyección de Ingresos</button>
-                
-                <p style="margin-top: 1rem; font-weight: bold;">
+
+                <p class="mensaje-destacado">
                     Resultado Estimado: <span id="resultadoProyeccion">$0 COP</span>
                 </p>
             </aside>
@@ -183,7 +181,7 @@
         <section id="empresas-resumen">
             <h2>Información empresarial</h2>
 
-            <table border="1">
+            <table>
                 <caption>
                     Ejemplo de actividades relacionadas con el sector empresarial de Casanare
                 </caption>
@@ -221,80 +219,15 @@
             </p>
         </aside>
 
-<<<<<<< HEAD
-=======
-        <!-- ======================================================== -->
-        <!-- AQUÍ ESTÁ LA NUEVA SECCIÓN DE LA TABLA Y EL FORMULARIO   -->
-        <!-- ======================================================== -->
->>>>>>> 845414b2f1fb68f177b4ed922ae31edc2b9f7b9a
         <section id="registro-negocios">
-            <h2>Registro Dinámico de Nuevos Comercios</h2>
-            
-            <form id="form-negocio" novalidate>
-                <fieldset>
-                    <legend>Añadir nuevo negocio a la base de datos</legend>
-                    
-                    <div class="form-group">
-                        <label for="nombreNegocio">Nombre del Comercio</label>
-                        <input type="text" id="nombreNegocio" placeholder="Ej. Ferretería El Llano" required>
-                        <span id="error-nombreNegocio" style="color: red; font-size: 0.9em; display: block; margin-top: 5px;"></span>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="municipioNegocio">Municipio</label>
-                        <select id="municipioNegocio" required>
-                            <option value="">Seleccione un municipio</option>
-                            <option value="Yopal">Yopal</option>
-                            <option value="Aguazul">Aguazul</option>
-                            <option value="Tauramena">Tauramena</option>
-                            <option value="Paz de Ariporo">Paz de Ariporo</option>
-                            <option value="Villanueva">Villanueva</option>
-                        </select>
-                        <span id="error-municipioNegocio" style="color: red; font-size: 0.9em; display: block; margin-top: 5px;"></span>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="sectorNegocio">Sector Predominante</label>
-                        <select id="sectorNegocio" required>
-                            <option value="">Seleccione el sector</option>
-                            <option value="Comercio al por menor">Comercio al por menor</option>
-                            <option value="Servicios">Servicios</option>
-                            <option value="Agroindustria">Agroindustria</option>
-                            <option value="Turismo y Gastronomía">Turismo y Gastronomía</option>
-                        </select>
-                        <span id="error-sectorNegocio" style="color: red; font-size: 0.9em; display: block; margin-top: 5px;"></span>
-                    </div>
-                    
-                </fieldset>
-                <button type="submit" id="btn-guardar-negocio">Registrar Comercio</button>
-                <p id="aviso-negocio" style="margin-top: 1rem; font-weight: bold;"></p>
-            </form>
-
-            <article>
-                <h3>Directorio de Comercios Registrados</h3>
-                <table border="1">
-                    <thead>
-                        <tr>
-                            <th scope="col">Nombre del Comercio</th>
-                            <th scope="col">Municipio</th>
-                            <th scope="col">Sector</th>
-                            <th scope="col">Estado</th>
-                        </tr>
-                    </thead>
-                    <tbody id="cuerpotabla-negocios">
-<<<<<<< HEAD
-=======
-                        <!-- Los registros se inyectarán aquí -->
->>>>>>> 845414b2f1fb68f177b4ed922ae31edc2b9f7b9a
-                    </tbody>
-                </table>
-                <p id="resumen-negocios" style="margin-top: 1rem; font-weight: bold; color: var(--color-principal);"></p>
-            </article>
+            <h2>Registro Dinámico de Nuevos Comercios (Base de Datos)</h2>
+            <p>
+                Gestione el directorio mercantil directamente en nuestra base de datos MariaDB: registre nuevas empresas, edite sus datos o elimine registros obsoletos de forma permanente.
+            </p>
+            <p>
+                <a href="comercios.php" class="btn-enlace">Ir al Gestor de Comercios (Crear, Editar y Eliminar en BD)</a>
+            </p>
         </section>
-<<<<<<< HEAD
-=======
-        <!-- ======================================================== -->
->>>>>>> 845414b2f1fb68f177b4ed922ae31edc2b9f7b9a
 
         <section id="contacto">
             <h2>Contacto</h2>
@@ -324,7 +257,7 @@
     </main>
 
     <footer>
-        <h1>Estudiantes</h1>
+        <h2>Estudiantes</h2>
         <p>
             Juan Camilo Baron Bohorquez<br>David Fernando Aldana Flores<br>Hayder steven acevedo
         </p>

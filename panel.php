@@ -88,7 +88,7 @@ $horaInicio = isset($_SESSION['desde']) ? date('d/m/Y H:i:s', $_SESSION['desde']
     </main>
 
     <footer>
-        <h1>Estudiantes</h1>
+        <h2>Estudiantes</h2>
         <p>
             Juan Camilo Baron Bohorquez<br>David Fernando Aldana Flores<br>Hayder steven acevedo
         </p>
